@@ -1,0 +1,64 @@
+{
+  "name": "Track Your Sales — موظف",
+  "short_name": "TYS موظف",
+  "description": "تطبيق الموظف: تارجتك وإنجازاتك وعمولتك في مكان واحد",
+  "start_url": "/tys/home/",
+  "scope": "/tys/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fffaf5",
+  "theme_color": "#ff7900",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "/tys/app-icon-emp-192-v3.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/tys/app-icon-emp-512-v3.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/tys/app-icon-emp-maskable-512-v3.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "/tys/",
+  "categories": [
+    "business",
+    "productivity"
+  ],
+  "shortcuts": [
+    {
+      "name": "تسجيل إنجاز",
+      "short_name": "تسجيل",
+      "url": "/tys/log/",
+      "icons": [
+        {
+          "src": "/tys/app-icon-emp-192-v3.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "التارجت",
+      "short_name": "التارجت",
+      "url": "/tys/target/",
+      "icons": [
+        {
+          "src": "/tys/app-icon-emp-192-v3.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}

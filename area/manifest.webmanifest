@@ -1,0 +1,39 @@
+{
+  "name": "Track Your Sales — مدير منطقة",
+  "short_name": "TYS مدير منطقة",
+  "description": "تطبيق مدير المنطقة: متابعة كل فروع وموظفين المنطقة",
+  "start_url": "/tys/area/",
+  "scope": "/tys/area/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fffaf5",
+  "theme_color": "#ff7900",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "/tys/area/app-icon-area-192-v3.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/tys/area/app-icon-area-512-v3.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/tys/area/app-icon-area-maskable-512-v3.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "/tys/area/",
+  "categories": [
+    "business",
+    "productivity"
+  ],
+  "shortcuts": []
+}

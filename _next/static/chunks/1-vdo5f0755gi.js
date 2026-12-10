@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,17899,r=>{"use strict";var e=r.i(71645);r.s(["TlPwaRegister",0,function(){return(0,e.useEffect)(()=>{if("serviceWorker"in navigator)try{navigator.serviceWorker.register("/tys/tl/sw.js",{scope:"/tys/tl/"}).catch(()=>{})}catch{}},[]),null}])}]);

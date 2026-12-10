@@ -1,0 +1,8 @@
+:HL["/tys/_next/static/chunks/0nr7n18pkmeah.css","style"]
+:HL["/tys/_next/static/chunks/0hquhcupyxazi.css","style"]
+:HL["/tys/_next/static/chunks/1aqhgvmbyhwmf.css","style"]
+:HL["/tys/fonts/1-cairo-arabic-variable.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"target","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"(app)","h":100,"c":"$Q2"}]]
+0:{"b":"xVX8iJIMD_697KzxaF0Zh","t":{"t":{"s":"","h":88,"c":"$Q1"}}}
