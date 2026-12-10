@@ -20,7 +20,7 @@ jobs:
       - name: fetch build
         run: |
           mkdir -p public
-          curl -sSL -o site.zip https://github.com/mahmoudkhairyy-cell/tys/releases/download/site/4-tys-site.zip
+          curl -sSL -o site.zip https://github.com/mahmoudkhairyy-cell/tys/releases/download/site/site-2.4.zip
           unzip -q site.zip -d public
           touch public/.nojekyll
           ls public
